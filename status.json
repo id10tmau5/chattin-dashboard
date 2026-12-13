@@ -1,16 +1,16 @@
 {
-  "status": "Unknown",
-  "currentLocation": null,
+  "status": "Inmate",
+  "currentLocation": "SCI Cambridge Springs",
   "permanentLocation": null,
   "inmateNumber": "PE1239",
   "paroleNumber": "345JW",
   "lastDOCUpdate": null,
   "age": null,
-  "notes": "No active record found by inmate number or name in the DOC locator. Not confirmation of discharge \u2014 verify via VINELink or by calling PA SAVIN.",
+  "notes": "Inmate locator lists active incarceration at SCI Cambridge Springs.",
   "sourcesChecked": [
     "inmatelocator.cor.pa.gov (Playwright headless scrape)"
   ],
-  "confidence": "Low",
-  "lastChecked": "2026-12-12T22:51:32Z",
+  "confidence": "High",
+  "lastChecked": "2026-12-13T22:26:51Z",
   "checkedBy": "GitHub Actions (automatic daily scrape)"
 }
